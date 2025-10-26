@@ -1,0 +1,6 @@
+boto3
+PyMySQL
+python-dotenv
+paramiko<3.5.0
+sshtunnel
+rich
